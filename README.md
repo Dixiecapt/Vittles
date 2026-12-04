@@ -2,7 +2,7 @@
 
 <img src="icon.png" width="160" alt="Vittles: a skillet of sea pie">
 
-**Download:** see the [latest release](https://github.com/Dixiecapt/Vittles/releases/latest): `Vittles-1.0.68.zip` to put in by hand (the `Vittles` folder goes into `BepInEx\plugins`), `Vittles-1.0.68-thunderstore.zip` for r2modman / Thunderstore, and `Vittling_Book.pdf`, the illustrated manual. **Vittles needs [Better Stoves 1.0.20](https://github.com/Dixiecapt/Better-Stoves/releases/latest).**
+**Download:** see the [latest release](https://github.com/Dixiecapt/Vittles/releases/latest): `Vittles-1.0.70.zip` to put in by hand (the `Vittles` folder goes into `BepInEx\plugins`), `Vittles-1.0.70-thunderstore.zip` for r2modman / Thunderstore, and `Vittling_Book.pdf`, the illustrated manual. **Vittles needs [Better Stoves 1.0.20](https://github.com/Dixiecapt/Better-Stoves/releases/latest).**
 
 **Made by Dixiecapt with M.I.D.N**
 
@@ -10,7 +10,7 @@
 
 Vittles turns your ship's galley into a working kitchen. Fry, grill, stew, bake, mill, pickle and salt down meat, and every dish you make feeds you better than raw food.
 
-This is the **beta, Vittles 1.0.68**. It needs **Better Stoves 1.0.20** (installed for you by the mod manager).
+This is the **beta, Vittles 1.0.70**. It needs **Better Stoves 1.0.20** (installed for you by the mod manager).
 
 **The Vittling Book** (`Vittling_Book.pdf`, 52 pages, in this package) is the full manual: every recipe, step by step, with engraved plates. You also carry a shorter **Victualling Book** in game.
 
@@ -21,10 +21,10 @@ This is the **beta, Vittles 1.0.68**. It needs **Better Stoves 1.0.20** (install
 | Pans and bowls | A cast-iron skillet, a wok, a baking sheet, and wooden, metal and porcelain bowls |
 | Cooking | Stir-fry, grilling in a pan, cold mixes, soups made with drink, porridge, rice, bread, pies and puddings |
 | Named dishes | Pease soup, lobscouse, ship's chowder, bubble and squeak, sea pie, plum duff, figgy dowdy and more, each with a bonus |
-| New foods | Cabbage, dried peas, limes, sea biscuit, beef, eggs, rice, spices and coconuts |
+| New foods | Cabbage, dried peas, limes, sea biscuit, beef, eggs, rice, spices and coconuts; bacon cut from pork slices |
 | Mills | Grain mills in ten towns that grind oatmeal, flour, rice and spices |
 | Baking | Bread, pies and puddings in the ovens of Better Stoves' Brick Galley and Camboose, and on the Brodie's gridiron |
-| Keeping food | Preserving jars, sauerkraut, casks of salt pork and salt beef, crates you nail shut |
+| Keeping food | Preserving jars (one at a time or by the crate), sauerkraut, casks of salt pork and salt beef, crates you nail shut |
 | Livestock | A chicken coop with three hens that lay eggs |
 | Grog | The navy's drink, mixed in a mug, bottle, bucket, barrel or pot |
 | The Victualling Book | An in-game book with your provisions aboard, the cooking guide and your own cook's log |
